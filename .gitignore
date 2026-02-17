@@ -1,0 +1,66 @@
+# ---------------------------
+# Java / Maven
+# ---------------------------
+/target/
+/*.class
+/*.jar
+/*.war
+/*.ear
+
+# ---------------------------
+# Maven
+# ---------------------------
+/.mvn/
+/.mvn/wrapper/maven-wrapper.jar
+!/.mvn/wrapper/maven-wrapper.properties
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.versionsBackup
+**/pom.xml.next
+**/release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.log
+
+# ---------------------------
+# Spring Boot
+# ---------------------------
+/spring-boot-*.log
+/*.log
+
+# ---------------------------
+# IntelliJ IDEA
+# ---------------------------
+*.iml
+*.ipr
+*.iws
+.idea/
+/out/
+
+# ---------------------------
+# Eclipse
+# ---------------------------
+*.classpath
+*.project
+*.settings/
+*.factorypath
+
+# ---------------------------
+# OS / Editor
+# ---------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+
+# ---------------------------
+# Redis / Local Data
+# ---------------------------
+/dump.rdb
+/*.rdb
+/*.aof
